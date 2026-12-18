@@ -1,5 +1,9 @@
 # Evoltrix Labs · UI redesign
 
+[Download the interactive demo](https://github.com/gabrielolarinre74-pixel/evoltrix-labs-redesign/releases/download/v1.0.0/Evoltrix-Labs.html) · [Design brief (PDF)](https://github.com/gabrielolarinre74-pixel/evoltrix-labs-redesign/releases/download/v1.0.0/Evoltrix-design-brief.pdf)
+
+Open the downloaded HTML file in your browser. It includes the fonts, scripts and images and works offline.
+
 An independent design study of [Evoltrix Labs](https://www.evoltrixlabs.com/). The studio’s live site and its application systems are separate. This is a frontend demo. Use fictional details only.
 
 ![Desktop preview](previews/desktop.png)
@@ -23,6 +27,8 @@ npm run dev
 ```
 
 Run `npm run build` to type-check and bundle. Use `npm run preview` to inspect the production build. The site uses relative paths and hash navigation for static hosting.
+
+Run `npm run standalone` to generate the offline preview at `dist/Evoltrix-Labs.html`.
 
 ## Credits
 
